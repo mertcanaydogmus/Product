@@ -3,107 +3,194 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Mertcan Aydoğmuş — Portfolio. Industrial design and digital product portfolio.">
-<title>Portfolio — Mertcan Aydoğmuş</title>
-<link rel="preload" href="assets/poppins-200.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="portfolio-theme.css">
-<script>
-if (document.fonts) {
-  document.documentElement.classList.add('hero-font-loading');
-  document.fonts.load('200 48px Poppins').then(
-    () => document.documentElement.classList.remove('hero-font-loading'),
-    () => document.documentElement.classList.remove('hero-font-loading')
-  );
-}
-</script>
-<script src="script.js" defer></script>
-<script src="home-background.js" defer></script>
-<script src="about-gallery.js" defer></script>
-<link rel="stylesheet" href="espresso.css">
+<meta name="description" content="Mertcan Aydoğmuş — industrial designer. Objects, vehicles and spaces. Portfolio 2026.">
+<title>Mertcan Aydoğmuş — Portfolio</title>
 <link rel="icon" href="assets/favicon-orange.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-orange-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon-orange.png">
+<link rel="preload" href="assets/poppins-300.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="general.css">
+<script src="main.js" defer></script>
+<script src="fx.js" defer></script>
 </head>
-<body class="home dark portfolio-shell">
-<div class="ambient" aria-hidden="true"></div>
+<body>
+<!-- Calm version of the original portfolio's colour fields -->
+<div class="backdrop" aria-hidden="true"><canvas id="fx"></canvas></div>
+
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-  <a class="wordmark" href="#home">MERTCAN AYDOĞMUŞ</a>
-  <nav aria-label="Main navigation"><a href="#about">About</a><span aria-hidden="true">/</span><a href="#projects">Projects</a><span aria-hidden="true">/</span><a href="resume.html">Resume</a><span aria-hidden="true">/</span><a href="mailto:m.aydogmus58@gmail.com" data-contact>Contact</a></nav>
+
+<header class="nav-wrap">
+  <nav class="nav glass" aria-label="Main navigation">
+    <a class="wordmark" href="#home">MERTCAN AYDOĞMUŞ</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="resume.html">Resume</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 </header>
-<main id="main" class="home-flow">
-  <section id="home" class="landing" aria-labelledby="portfolio-title">
-    <div class="hero-title"><h1 id="portfolio-title">PORTFOLIO<span>.</span></h1><p class="hero-year">2026</p></div>
-    <a class="explore-link" href="#about" aria-label="Scroll to About"><span aria-hidden="true">⌄</span></a>
-  </section>
-  <section id="about" class="about-story home-about wrap" aria-labelledby="hello-title">
-  <section class="about-gallery" aria-label="Personal photographs" aria-roledescription="carousel">
-    <div class="about-photo-frame" tabindex="0" aria-label="Photo gallery">
-        <figure class="about-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 5" aria-hidden="false">
-          <img class="about-photo" src="assets/about/presentation.webp" width="1147" height="877" alt="Mertcan presenting his XFLARE industrial design graduation project" decoding="async">
-        </figure>
-        <figure class="about-slide is-behind-left" role="group" aria-roledescription="slide" aria-label="2 of 5" aria-hidden="true">
-          <img class="about-photo" src="assets/about/photography.webp" width="1600" height="1066" alt="Mertcan taking a photograph in a historic stone building, with a cat beside him" decoding="async">
-        </figure>
-        <figure class="about-slide is-behind-right" role="group" aria-roledescription="slide" aria-label="3 of 5" aria-hidden="true">
-          <img class="about-photo" src="assets/about/musical.webp" width="1066" height="1600" alt="Mertcan performing in a musical on stage" decoding="async">
-        </figure>
-        <figure class="about-slide" role="group" aria-roledescription="slide" aria-label="4 of 5" aria-hidden="true">
-          <img class="about-photo" src="assets/about/rehearsal.webp" width="1357" height="1063" alt="Mertcan rehearsing a musical with fellow performers" decoding="async">
-        </figure>
-        <figure class="about-slide" role="group" aria-roledescription="slide" aria-label="5 of 5" aria-hidden="true">
-          <img class="about-photo" src="assets/about/backstage.webp" width="1200" height="1315" alt="Mertcan backstage in costume before a musical performance" decoding="async">
-        </figure>
-    </div>
-    <div class="about-gallery-controls" hidden>
-      <button class="gallery-arrow" type="button" data-gallery-previous aria-label="Previous photo">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
-      </button>
-      <div class="gallery-dots" aria-label="Choose a photo">
-        <button type="button" class="gallery-dot is-active" data-gallery-index="0" aria-label="Photo 1: Mertcan presenting his XFLARE industrial design graduation project" aria-current="true"><span></span></button>
-        <button type="button" class="gallery-dot" data-gallery-index="1" aria-label="Photo 2: Mertcan taking a photograph in a historic stone building, with a cat beside him"><span></span></button>
-        <button type="button" class="gallery-dot" data-gallery-index="2" aria-label="Photo 3: Mertcan performing in a musical on stage"><span></span></button>
-        <button type="button" class="gallery-dot" data-gallery-index="3" aria-label="Photo 4: Mertcan rehearsing a musical with fellow performers"><span></span></button>
-        <button type="button" class="gallery-dot" data-gallery-index="4" aria-label="Photo 5: Mertcan backstage in costume before a musical performance"><span></span></button>
+
+<main id="main">
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-copy">
+      <p class="kicker reveal">Portfolio — 2026</p>
+      <h1 class="hero-name reveal">Mertcan<br><span>Aydoğmuş</span></h1>
+      <ul class="hero-tags reveal" aria-label="Focus">
+        <li>Industrial Designer</li>
+        <li>Physical Products</li>
+        <li>METU</li>
+      </ul>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#work">See projects
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <a class="btn btn-glass" href="resume.html">Resume</a>
       </div>
-      <button class="gallery-arrow" type="button" data-gallery-next aria-label="Next photo">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
-      </button>
     </div>
-    <p class="visually-hidden" data-gallery-status role="status" aria-live="polite"></p>
+
+    <div class="deck-wrap reveal">
+      <div class="deck" aria-label="Featured projects" aria-roledescription="carousel">
+        <a class="deck-card glass" href="xflare.html" data-glow="#c8541a" data-glow2="#5a1f12" data-title="XFLARE" data-desc="A connected field system for forest firefighters">
+          <img src="assets/cards/xflare.webp" alt="XFLARE drone controller and smartwatch in front of fire trucks" style="--wh:2574/1100;object-position:50% 50%">
+        </a>
+        <a class="deck-card glass" href="harma.html" data-glow="#4d7f8c" data-glow2="#8b6b3f" data-title="HARMA E-BRT" data-desc="An electric mobility identity shaped by Ankara">
+          <img src="assets/cards/harma.webp" alt="HARMA electric bus on a city street" style="--wh:1970/1100;object-position:22% 50%">
+        </a>
+        <a class="deck-card glass" href="espresso.html" data-glow="#c8951f" data-glow2="#6b3f12" data-title="Maffilato" data-desc="A hands-on espresso ritual, shaped by manual control">
+          <img src="assets/cards/espresso.webp" alt="Yellow Maffilato manual espresso machine" style="--wh:1920/1080;object-position:50% 50%">
+        </a>
+        <a class="deck-card glass" href="sigma-wardrobe.html" data-glow="#97795a" data-glow2="#3f4a55" data-title="Wardrobe" data-desc="Industrial framing, adapted to everyday storage">
+          <img src="assets/cards/sigma-wardrobe.webp" alt="Glass and wood wardrobe on an aluminium frame" style="--wh:1956/1100;object-position:50% 50%">
+        </a>
+        <a class="deck-card glass" href="mobile-infirmary.html" data-glow="#3f6fb5" data-glow2="#a33a3a" data-title="Mobile Infirmary" data-desc="A portable care environment for disaster zones">
+          <img src="assets/cards/mobile-infirmary.webp" alt="Mobile Infirmary driving through a street of earthquake rubble" style="--wh:2003/1100;object-position:51% 50%">
+        </a>
+        <a class="deck-card glass" href="prodesign.html" data-glow="#2f8a4c" data-glow2="#b02a2a" data-title="Stand Designs for ProDesign" data-desc="Brand experiences translated into physical spaces">
+          <img src="assets/cards/prodesign.webp" alt="Puma pop-up stand with a green floor" style="--wh:1956/1100;object-position:62% 50%">
+        </a>
+      </div>
+      <div class="deck-caption glass" aria-live="polite">
+        <span class="deck-count"><b data-deck-num>01</b> / 06</span>
+        <div class="deck-text"><strong data-deck-title>XFLARE</strong><span data-deck-desc>A connected field system for forest firefighters</span></div>
+        <div class="deck-nav">
+          <button type="button" data-deck-prev aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+          <button type="button" data-deck-next aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
   </section>
-  <section class="about-copy" aria-labelledby="hello-title">
-    <h2 id="hello-title">HELLO!</h2><p>I'm Mertcan. When approaching design, I see products not just as physical objects, but as tangible bridges built between people and their daily environments. I use my analytical perspective to craft industrial designs that make life easier in the physical world.</p>
-<p>I want to design technology-integrated products that are actually easy for everyday users to handle. My focus is on turning complex mechanics and smart technology into intuitive, ergonomic forms, making human-product interaction feel natural and effortless.</p>
-<p>When I step away from the design desk, you can catch me stepping onto the stage as an actor and vocalist in musicals, capturing moments through photography, or diving deep into the details of coffee brewing techniques.</p></section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="scatter reveal" aria-label="Personal photographs">
+      <figure class="ph ph-a glass"><img src="assets/about/graduation.jpg" alt="Mertcan at METU graduation holding a 06 ID 2026 plate" style="--wh:1600/1103"></figure>
+      <figure class="ph ph-b glass"><img src="assets/about/musical.webp" alt="Mertcan performing in a musical" style="--wh:1066/1600"></figure>
+      <figure class="ph ph-d glass"><img src="assets/about/photography.webp" alt="Mertcan taking a photograph" style="--wh:1600/1066"></figure>
+      <figure class="ph ph-c glass"><img src="assets/about/presentation.webp" alt="Mertcan presenting his XFLARE project" style="--wh:1147/877"></figure>
+      <figure class="ph ph-e glass"><img src="assets/about/rome.jpg" alt="Mertcan inside the Colosseum in Rome" style="--wh:1600/1200"></figure>
+      <figure class="ph ph-f glass"><img src="assets/about/gala.jpg" alt="Mertcan in a suit at an evening event" style="--wh:1500/2000"></figure>
+    </div>
+    <div class="about-copy glass reveal">
+      <p class="kicker">About</p>
+      <h2>Hello!</h2>
+      <p>I'm Mertcan. When approaching design, I see products not just as physical objects, but as tangible bridges built between people and their daily environments. I use my analytical perspective to craft industrial designs that make life easier in the physical world.</p>
+      <p>I want to design technology-integrated products that are actually easy for everyday users to handle. My focus is on turning complex mechanics and smart technology into intuitive, ergonomic forms, making human-product interaction feel natural and effortless.</p>
+      <p>When I step away from the design desk, you can catch me stepping onto the stage as an actor and vocalist in musicals, capturing moments through photography, or diving deep into the details of coffee brewing techniques.</p>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section">
+    <div class="section-head reveal">
+      <p class="kicker">Projects</p>
+      <h2>Portfolio content</h2>
+      <p class="section-lede">Objects, vehicles and spaces. Six explorations of industrial design.</p>
+    </div>
+
+    <div class="category">
+      <div class="grid">
+        <a class="project glass spot reveal" href="xflare.html">
+          <div class="project-media"><img src="assets/cards/xflare.webp" alt="XFLARE drone controller and smartwatch in front of fire trucks" loading="lazy" style="--wh:2574/1100;object-position:50% 50%"></div>
+          <div class="project-info">
+            <div><span class="num">01</span><h3>XFLARE</h3><p>A connected field system for forest firefighters</p></div>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </a>
+        <a class="project glass spot reveal" href="harma.html">
+          <div class="project-media"><img src="assets/cards/harma.webp" alt="HARMA electric bus on a city street" loading="lazy" style="--wh:1970/1100;object-position:22% 50%"></div>
+          <div class="project-info">
+            <div><span class="num">02</span><h3>HARMA E-BRT</h3><p>An electric mobility identity shaped by Ankara</p></div>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </a>
+        <a class="project glass spot reveal" href="espresso.html">
+          <div class="project-media"><img src="assets/cards/espresso.webp" alt="Yellow Maffilato manual espresso machine" loading="lazy" style="--wh:1920/1080;object-position:50% 50%"></div>
+          <div class="project-info">
+            <div><span class="num">03</span><h3>Maffilato</h3><p>A hands-on espresso ritual, shaped by manual control</p></div>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </a>
+        <a class="project glass spot reveal" href="sigma-wardrobe.html">
+          <div class="project-media"><img src="assets/cards/sigma-wardrobe.webp" alt="Glass and wood wardrobe on an aluminium frame" loading="lazy" style="--wh:1956/1100;object-position:50% 50%"></div>
+          <div class="project-info">
+            <div><span class="num">04</span><h3>Wardrobe</h3><p>Industrial framing, adapted to everyday storage</p></div>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </a>
+        <a class="project glass spot reveal" href="mobile-infirmary.html">
+          <div class="project-media"><img src="assets/cards/mobile-infirmary.webp" alt="Mobile Infirmary driving through a street of earthquake rubble" loading="lazy" style="--wh:2003/1100;object-position:51% 50%"></div>
+          <div class="project-info">
+            <div><span class="num">05</span><h3>Mobile Infirmary</h3><p>A portable care environment for disaster zones</p></div>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </a>
+        <a class="project glass spot reveal" href="prodesign.html">
+          <div class="project-media"><img src="assets/cards/prodesign.webp" alt="Puma pop-up stand with a green floor" loading="lazy" style="--wh:1956/1100;object-position:62% 50%"></div>
+          <div class="project-info">
+            <div><span class="num">06</span><h3>Stand Designs for ProDesign</h3><p>Brand experiences translated into physical spaces</p></div>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
 
   </section>
-  <section id="projects" class="projects-main home-projects wrap" aria-labelledby="projects-title"><div class="projects-intro"><div><h2 id="projects-title">Portfolio Content</h2><p>Objects, vehicles and spaces. Six explorations of industrial design.</p></div><span>06 PROJECTS</span></div><div class="project-grid"><article class="project-card"><a href="xflare.html"><div class="card-image"><img src="assets/visual-02-00.webp" alt="XFLARE" loading="lazy" decoding="async"></div><div class="card-copy"><h2><span>01</span> XFLARE</h2><p>A connected field system for forest firefighters.</p></div></a></article><article class="project-card"><a href="harma.html"><div class="card-image"><img src="assets/visual-19-02.webp" alt="HARMA E-BRT" loading="lazy" decoding="async"></div><div class="card-copy"><h2><span>02</span> HARMA E-BRT</h2><p>An electric mobility identity shaped by Ankara.</p></div></a></article><article class="project-card"><a href="mobile-infirmary.html"><div class="card-image"><img src="assets/visual-24-00.webp" alt="Mobile Infirmary" loading="lazy" decoding="async"></div><div class="card-copy"><h2><span>03</span> Mobile Infirmary</h2><p>A portable care environment for disaster zones.</p></div></a></article><article class="project-card"><a href="prodesign.html"><div class="card-image"><img src="assets/visual-39-00.webp" alt="Stand Designs for Prodesign" loading="lazy" decoding="async"></div><div class="card-copy"><h2><span>04</span> Stand Designs for Prodesign</h2><p>Brand experiences translated into physical spaces.</p></div></a></article><article class="project-card espresso-card"><a href="espresso.html"><div class="card-image"><img src="assets/espresso/hero-cover.png" alt="Maffilato manual espresso machine" loading="lazy" decoding="async" width="1920" height="1080"></div><div class="card-copy"><h2><span>05</span> Maffilato</h2><p>A hands-on espresso ritual, shaped by manual control.</p></div></a></article><article class="project-card sigma-card"><a href="sigma-wardrobe.html"><div class="card-image"><img src="assets/sigma/source-75.jpg" alt="Wardrobe with an aluminium profile frame and timber panels" loading="lazy" decoding="async" width="5990" height="3369"></div><div class="card-copy"><h2><span>06</span> Wardrobe</h2><p>Industrial framing, adapted to everyday storage.</p></div></a></article></div></section>
-  <section id="resume" class="home-resume wrap" aria-labelledby="resume-title">
-    <div class="resume-summary-intro">
-      <h2 id="resume-title">Resume</h2>
-      <p>Industrial design, digital products, and intuitive user experiences.</p>
-      <a class="text-action" href="resume.html">View full resume <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section-head reveal">
+      <p class="kicker">Resume</p>
+      <h2>Experience &amp; education</h2>
     </div>
-    <div class="resume-summary-list">
-      <article class="resume-summary-row"><div><h3>Bachelor of Industrial Design</h3><p>Middle East Technical University</p><p>GPA: 3.42/4</p></div><span>2022 — 2026</span></article>
-      <article class="resume-summary-row"><div><h3>Design Intern</h3><p>Commencis · Future Commencer Programme</p></div><span>2026</span></article>
-      <article class="resume-summary-row"><div><h3>Graduation Project</h3><p>CES Advanced Armour</p></div><span>2026</span></article>
-      <article class="resume-summary-row"><div><h3>Industrial Designer &amp; Intern</h3><p>KUENTA</p></div><span>2025 — 2026</span></article>
-      <article class="resume-summary-row"><div><h3>Design Intern</h3><p>ProDesign</p></div><span>September 2024</span></article>
-      <article class="resume-summary-row"><div><h3>Production Intern</h3><p>FNSS Defense Systems</p></div><span>July 2024</span></article>
-    </div>
+    <ol class="timeline">
+      <li class="glass reveal"><span class="when">2026</span><div><h3>Intern, Future Commencer Programme</h3><p>Commencis</p></div></li>
+      <li class="glass reveal"><span class="when">2026</span><div><h3>Graduation Project</h3><p>CES Advanced Armour</p></div></li>
+      <li class="glass reveal"><span class="when">2025 — 2026</span><div><h3>Industrial Design Intern &amp; Part-Time Designer</h3><p>KUENTA</p></div></li>
+      <li class="glass reveal"><span class="when">Sep 2024</span><div><h3>Intern</h3><p>ProDesign</p></div></li>
+      <li class="glass reveal"><span class="when">Jul 2024</span><div><h3>Intern</h3><p>FNSS Savunma Sistemleri</p></div></li>
+      <li class="glass reveal"><span class="when">2022 — 2026</span><div><h3>Bachelor of Industrial Design</h3><p>Middle East Technical University · GPA 3.42/4</p></div></li>
+    </ol>
   </section>
-  <section id="contact" class="home-contact wrap" aria-labelledby="contact-title">
-    <h2 id="contact-title">Let’s work together.</h2>
-    <p>For design collaborations or a conversation, say hello.</p>
-    <div class="contact-links">
-      <a class="contact-email" href="mailto:m.aydogmus58@gmail.com" data-contact>m.aydogmus58@gmail.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-      <a class="contact-linkedin" href="https://www.linkedin.com/in/mertcan-aydogmus" target="_blank" rel="noopener noreferrer">LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="contact glass reveal">
+      <p class="kicker">Contact</p>
+      <h2>Let’s work together.</h2>
+      <p class="contact-sub">For design collaborations or a conversation, say hello.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:m.aydogmus58@gmail.com">m.aydogmus58@gmail.com</a>
+        <a class="btn btn-glass" href="https://www.linkedin.com/in/mertcan-aydogmus" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
     </div>
   </section>
 </main>
-<footer class="home-footer wrap"><p>© 2026 Mertcan Aydoğmuş</p><a href="#home">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a></footer>
+
+<footer class="footer">
+  <p>© 2026 Mertcan Aydoğmuş</p>
+  <a href="#home">Back to top ↑</a>
+</footer>
 </body>
 </html>
